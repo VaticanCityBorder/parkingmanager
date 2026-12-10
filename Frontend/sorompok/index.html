@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorompók és napló – Parkolás</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="fejlec">
+      <div class="fejlec-sor">
+        <a class="logo" href="../admin/index.html">Üzemeltetői felület</a>
+
+        <!-- Hamburger menü JavaScript nélkül: a jelölőnégyzet állapota (:checked) nyitja a menüt -->
+        <input type="checkbox" id="menu-kapcsolo" class="menu-kapcsolo" />
+        <label for="menu-kapcsolo" class="hamburger" aria-label="Menü">☰</label>
+
+        <nav class="menu">
+          <a href="../admin/index.html">Áttekintés</a>
+          <a href="../sorompok/index.html">Sorompók és napló</a>
+          <a href="../kijelzo/index.html">Kijelző</a>
+          <a href="../fooldal/index.html">Weboldal</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="oldal">
+      <h1>Sorompók és eseménynapló</h1>
+      <p>A be- és kilépési pontok állapota, valamint a legutóbbi események.</p>
+
+      <div class="sorompo-lista">
+        <div class="sorompo allapot">
+          <h3>Bejárat A</h3>
+          <span class="cimke zold">NYITVA</span>
+        </div>
+        <div class="sorompo allapot">
+          <h3>Kijárat B</h3>
+          <span class="cimke zold">NYITVA</span>
+        </div>
+        <div class="sorompo allapot">
+          <h3>Kijárat C</h3>
+          <span class="cimke piros">ZÁRVA</span>
+        </div>
+      </div>
+
+      <section class="doboz">
+        <h2>Eseménynapló</h2>
+        <div class="sor">
+          <strong>ABC-123</strong>
+          <span>08:42</span>
+          <span>
+            <span class="pont-jel zold"></span>Belépés engedélyezve
+          </span>
+        </div>
+        <div class="sor">
+          <strong>XYZ-908</strong>
+          <span>09:16</span>
+          <span>
+            <span class="pont-jel narancs"></span>Kilépés engedélyezve
+          </span>
+        </div>
+        <div class="sor">
+          <strong>KLM-442</strong>
+          <span>09:28</span>
+          <span>
+            <span class="pont-jel zold"></span>Belépés engedélyezve
+          </span>
+        </div>
+        <div class="sor">
+          <strong>DEF-771</strong>
+          <span>09:51</span>
+          <span>
+            <span class="pont-jel zold"></span>Belépés engedélyezve
+          </span>
+        </div>
+        <div class="sor">
+          <strong>GHI-225</strong>
+          <span>10:02</span>
+          <span>
+            <span class="pont-jel zold"></span>Belépés engedélyezve
+          </span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

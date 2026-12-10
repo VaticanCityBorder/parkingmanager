@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bérletvásárlás – Parkolás</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="fejlec">
+      <div class="fejlec-sor">
+        <a class="logo" href="../fooldal/index.html">Parkolás</a>
+
+        <!-- Hamburger menü JavaScript nélkül: a jelölőnégyzet állapota (:checked) nyitja a menüt -->
+        <input type="checkbox" id="menu-kapcsolo" class="menu-kapcsolo" />
+        <label for="menu-kapcsolo" class="hamburger" aria-label="Menü">☰</label>
+
+        <nav class="menu">
+          <a href="../parkolok/index.html">Parkolók</a>
+          <a href="../berlet/index.html">Bérletvásárlás</a>
+          <a href="../belepes/index.html">Belépés</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="oldal">
+      <h1>Bérletvásárlás</h1>
+      <p>Add meg az adatokat a parkolóbérlet igényléséhez.</p>
+
+      <section class="urlap">
+        <h2>Bérlet adatai</h2>
+
+        <label for="nev">Név</label>
+        <input type="text" id="nev" placeholder="Teljes név" />
+
+        <label for="email">E-mail cím</label>
+        <input type="email" id="email" placeholder="nev@email.hu" />
+
+        <label for="rendszam">Rendszám</label>
+        <input type="text" id="rendszam" placeholder="ABC-123" />
+
+        <label for="parkolo">Parkoló</label>
+        <select id="parkolo">
+          <option>Válassz parkolót</option>
+          <option>Kelenföldi parkolóház</option>
+          <option>Belvárosi mélygarázs</option>
+          <option>Móricz parkoló</option>
+        </select>
+
+        <label>Időtartam</label>
+        <!-- Az időtartam kiválasztása JavaScript nélkül: rádiógombok, a kijelölt állapotot a CSS (:checked) színezi -->
+        <div class="idotartam">
+          <div class="opcio">
+            <input type="radio" name="idotartam" id="honap1" checked />
+            <label for="honap1" class="valasztas"><strong>1 hónap</strong> 12 990 Ft</label>
+          </div>
+          <div class="opcio">
+            <input type="radio" name="idotartam" id="honap3" />
+            <label for="honap3" class="valasztas"><strong>3 hónap</strong> 34 990 Ft</label>
+          </div>
+        </div>
+
+        <!-- A fizetés oldal később készül el, egyelőre a gomb nem csinál semmit -->
+        <button type="button" class="gomb teljes">Tovább a fizetéshez</button>
+      </section>
+
+      <p class="kis-szoveg">A fizetés biztonságos bankkártyás felületen történik.</p>
+    </main>
+
+    <footer class="lablec">
+      <a class="link-gomb" href="../admin/index.html">Üzemeltetői felület</a>
+    </footer>
+  </body>
+</html>

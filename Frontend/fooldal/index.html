@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parkolás</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="fejlec">
+      <div class="fejlec-sor">
+        <a class="logo" href="../fooldal/index.html">Parkolás</a>
+
+        <!-- Hamburger menü JavaScript nélkül: a jelölőnégyzet állapota (:checked) nyitja a menüt -->
+        <input type="checkbox" id="menu-kapcsolo" class="menu-kapcsolo" />
+        <label for="menu-kapcsolo" class="hamburger" aria-label="Menü">☰</label>
+
+        <nav class="menu">
+          <a href="../parkolok/index.html">Parkolók</a>
+          <a href="../berlet/index.html">Bérletvásárlás</a>
+          <a href="../belepes/index.html">Belépés</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="oldal">
+      <h1>Parkolóhelyek egyszerűen</h1>
+      <p>Keress szabad helyet, és intézd online a parkolást.</p>
+
+      <section class="hero">
+        <h2>Találj szabad parkolóhelyet</h2>
+        <p>Valós idejű kapacitásadatok, átlátható díjak és egyszerű online bérletvásárlás.</p>
+        <a class="gomb" href="../parkolok/index.html">Parkolók megtekintése</a>
+      </section>
+
+      <h2>Kiemelt parkolók</h2>
+      <div class="kartya-lista">
+        <div class="kartya">
+          <h3>Kelenföldi parkolóház</h3>
+          <p>128 szabad hely, Etele út</p>
+          <a class="link-gomb utvonal-gomb" href="https://www.google.com/maps/dir/?api=1&amp;destination=Kelenf%C3%B6ldi%20parkol%C3%B3h%C3%A1z%2C%20Etele%20%C3%BAt%2C%20Budapest"
+             target="_blank" rel="noopener noreferrer" title="Megnyitás a Google Térképen">📍 Útvonalterv</a>
+        </div>
+        <div class="kartya">
+          <h3>Belvárosi mélygarázs</h3>
+          <p>42 szabad hely, Deák tér</p>
+          <a class="link-gomb utvonal-gomb" href="https://www.google.com/maps/dir/?api=1&amp;destination=Belv%C3%A1rosi%20m%C3%A9lygar%C3%A1zs%2C%20De%C3%A1k%20t%C3%A9r%2C%20Budapest"
+             target="_blank" rel="noopener noreferrer" title="Megnyitás a Google Térképen">📍 Útvonalterv</a>
+        </div>
+        <div class="kartya">
+          <h3>Móricz parkoló</h3>
+          <p>18 szabad hely, Móricz Zsigmond körtér</p>
+          <a class="link-gomb utvonal-gomb" href="https://www.google.com/maps/dir/?api=1&amp;destination=M%C3%B3ricz%20parkol%C3%B3%2C%20M%C3%B3ricz%20Zsigmond%20k%C3%B6rt%C3%A9r%2C%20Budapest"
+             target="_blank" rel="noopener noreferrer" title="Megnyitás a Google Térképen">📍 Útvonalterv</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="lablec">
+      <a class="link-gomb" href="../admin/index.html">Üzemeltetői felület</a>
+    </footer>
+  </body>
+</html>

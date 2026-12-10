@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parkolókereső – Parkolás</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="fejlec">
+      <div class="fejlec-sor">
+        <a class="logo" href="../fooldal/index.html">Parkolás</a>
+
+        <!-- Hamburger menü JavaScript nélkül: a jelölőnégyzet állapota (:checked) nyitja a menüt -->
+        <input type="checkbox" id="menu-kapcsolo" class="menu-kapcsolo" />
+        <label for="menu-kapcsolo" class="hamburger" aria-label="Menü">☰</label>
+
+        <nav class="menu">
+          <a href="../parkolok/index.html">Parkolók</a>
+          <a href="../berlet/index.html">Bérletvásárlás</a>
+          <a href="../belepes/index.html">Belépés</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="oldal">
+      <h1>Parkolókereső</h1>
+      <p>Keress név, cím vagy szabad kapacitás alapján.</p>
+
+      <div class="kereso-sor">
+        <input type="text" placeholder="Parkoló neve vagy címe" aria-label="Parkoló neve vagy címe" />
+        <a class="gomb-vilagos"
+          href="https://www.google.com/maps/search/parkol%C3%B3/"
+          target="_blank" rel="noopener noreferrer">Legközelebbi parkoló</a>
+      </div>
+
+      <!-- Ideiglenes térkép reprezentáció, reactben lesz megoldva
+            A keresett parkoló lesz itt megjelenítve google térképen-->
+      <div class="terkep">
+        <svg class="utvonal" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <path class="szegely" d="M27 30 H40 V65 H55" />
+          <path class="vonal"   d="M27 30 H40 V65 H55" />
+        </svg>
+
+        <span class="pont" style="left: 27%; top: 30%"></span>
+        <span class="pont" style="left: 55%; top: 65%"></span>
+      </div>
+
+      <h2>Találatok</h2>
+      <div class="talalat-lista">
+        <div class="talalat">
+          <div>
+            <h3>Kelenföldi parkolóház</h3>
+            <p>Etele út</p>
+            <strong class="zold">128 szabad hely</strong>
+          </div>
+          <a class="gomb-vilagos" href="https://www.google.com/maps/dir/?api=1&amp;destination=Kelenf%C3%B6ldi%20parkol%C3%B3h%C3%A1z%2C%20Etele%20%C3%BAt%2C%20Budapest"
+             target="_blank" rel="noopener noreferrer" title="Megnyitás a Google Térképen">📍 Útvonalterv</a>
+        </div>
+        <div class="talalat">
+          <div>
+            <h3>Belvárosi mélygarázs</h3>
+            <p>Deák tér</p>
+            <strong class="zold">42 szabad hely</strong>
+          </div>
+          <a class="gomb-vilagos" href="https://www.google.com/maps/dir/?api=1&amp;destination=Belv%C3%A1rosi%20m%C3%A9lygar%C3%A1zs%2C%20De%C3%A1k%20t%C3%A9r%2C%20Budapest"
+             target="_blank" rel="noopener noreferrer" title="Megnyitás a Google Térképen">📍 Útvonalterv</a>
+        </div>
+        <div class="talalat">
+          <div>
+            <h3>Móricz parkoló</h3>
+            <p>Móricz Zsigmond körtér</p>
+            <strong class="zold">18 szabad hely</strong>
+          </div>
+          <a class="gomb-vilagos" href="https://www.google.com/maps/dir/?api=1&amp;destination=M%C3%B3ricz%20parkol%C3%B3%2C%20M%C3%B3ricz%20Zsigmond%20k%C3%B6rt%C3%A9r%2C%20Budapest"
+             target="_blank" rel="noopener noreferrer" title="Megnyitás a Google Térképen">📍 Útvonalterv</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="lablec">
+      <a class="link-gomb" href="../admin/index.html">Üzemeltetői felület</a>
+    </footer>
+  </body>
+</html>

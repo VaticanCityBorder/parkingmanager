@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belépés – Parkolás</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="fejlec">
+      <div class="fejlec-sor">
+        <a class="logo" href="../fooldal/index.html">Parkolás</a>
+
+        <!-- Hamburger menü JavaScript nélkül: a jelölőnégyzet állapota (:checked) nyitja a menüt -->
+        <input type="checkbox" id="menu-kapcsolo" class="menu-kapcsolo" />
+        <label for="menu-kapcsolo" class="hamburger" aria-label="Menü">☰</label>
+
+        <nav class="menu">
+          <a href="../parkolok/index.html">Parkolók</a>
+          <a href="../berlet/index.html">Bérletvásárlás</a>
+          <a href="../belepes/index.html">Belépés</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="oldal">
+      <h1>Fiók és belépés</h1>
+      <p>Jelentkezz be a bérleteid és adataid kezeléséhez.</p>
+
+      <section class="urlap kicsi">
+        <h2>Bejelentkezés</h2>
+
+        <label for="email">E-mail cím</label>
+        <input type="email" id="email" placeholder="nev@email.hu" />
+
+        <label for="jelszo">Jelszó</label>
+        <input type="password" id="jelszo" />
+
+        <!-- Egyelőre a belépés csak a főoldalra visz -->
+        <a class="gomb teljes" href="../fooldal/index.html">Bejelentkezés</a>
+
+        <p class="kis-szoveg">
+          Nincs még fiókod?
+          <a class="link-gomb" href="../regisztracio/index.html">Regisztráció</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="lablec">
+      <a class="link-gomb" href="../admin/index.html">Üzemeltetői felület</a>
+    </footer>
+  </body>
+</html>

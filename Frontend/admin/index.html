@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adminisztráció – Parkolás</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="fejlec">
+      <div class="fejlec-sor">
+        <a class="logo" href="../admin/index.html">Üzemeltetői felület</a>
+
+        <!-- Hamburger menü JavaScript nélkül: a jelölőnégyzet állapota (:checked) nyitja a menüt -->
+        <input type="checkbox" id="menu-kapcsolo" class="menu-kapcsolo" />
+        <label for="menu-kapcsolo" class="hamburger" aria-label="Menü">☰</label>
+
+        <nav class="menu">
+          <a href="../admin/index.html">Áttekintés</a>
+          <a href="../sorompok/index.html">Sorompók és napló</a>
+          <a href="../kijelzo/index.html">Kijelző</a>
+          <a href="../fooldal/index.html">Weboldal</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="oldal">
+      <h1>Adminisztráció</h1>
+      <p>A parkolóház teljes áttekintése egyetlen oldalon, a sorompók kezelésével együtt.</p>
+
+      <!-- Három számláló -->
+      <div class="szamlalok">
+        <div class="szamlalo">
+          <span>Bent lévő autók</span>
+          <strong class="lila">214</strong>
+        </div>
+        <div class="szamlalo">
+          <span>Szabad helyek</span>
+          <strong class="zold">128</strong>
+        </div>
+        <div class="szamlalo">
+          <span>Aktív bérletek</span>
+          <strong class="narancs">86</strong>
+        </div>
+      </div>
+
+      <!-- Napi forgalom: minden oszlop magassága a db értékből jön -->
+      <section class="doboz">
+        <h2>Napi forgalom</h2>
+        <p class="kis-szoveg">Belépések és kilépések óránként</p>
+        <div class="diagram">
+          <div class="oszlop-hely">
+            <div class="oszlop" style="height: 30px"></div>
+            <span>08</span>
+          </div>
+          <div class="oszlop-hely">
+            <div class="oszlop" style="height: 48px"></div>
+            <span>09</span>
+          </div>
+          <div class="oszlop-hely">
+            <div class="oszlop" style="height: 38px"></div>
+            <span>10</span>
+          </div>
+          <div class="oszlop-hely">
+            <div class="oszlop" style="height: 70px"></div>
+            <span>11</span>
+          </div>
+          <div class="oszlop-hely">
+            <div class="oszlop" style="height: 58px"></div>
+            <span>12</span>
+          </div>
+          <div class="oszlop-hely">
+            <div class="oszlop" style="height: 90px"></div>
+            <span>13</span>
+          </div>
+          <div class="oszlop-hely">
+            <div class="oszlop" style="height: 75px"></div>
+            <span>14</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="doboz">
+        <h2>Legutóbbi események</h2>
+        <div class="sor">
+          <strong>ABC-123</strong>
+          <span>08:42</span>
+          <span class="cimke zold">Belépés</span>
+        </div>
+        <div class="sor">
+          <strong>XYZ-908</strong>
+          <span>09:16</span>
+          <span class="cimke narancs">Kilépés</span>
+        </div>
+        <div class="sor">
+          <strong>KLM-442</strong>
+          <span>09:28</span>
+          <span class="cimke zold">Belépés</span>
+        </div>
+        <div class="sor">
+          <strong>DEF-771</strong>
+          <span>09:51</span>
+          <span class="cimke zold">Belépés</span>
+        </div>
+      </section>
+
+      <section class="doboz">
+        <h2>Sorompók kezelése</h2>
+        <p class="kis-szoveg">Nyisd vagy zárd a be- és kijárati sorompókat.</p>
+        <!-- A gomb valójában egy jelölőnégyzethez tartozó címke: kattintásra a CSS (:checked) cseréli a feliratot és a címkét -->
+        <div class="sorompo-lista">
+          <div class="sorompo">
+            <input type="checkbox" id="sorompo1" class="kapcsolo" checked />
+            <div>
+              <h3>Bejárat A</h3>
+              <span class="cimke zold ha-nyitva">NYITVA</span>
+              <span class="cimke piros ha-zarva">ZÁRVA</span>
+            </div>
+            <label for="sorompo1" class="gomb sotet ha-nyitva">Bezárás</label>
+            <label for="sorompo1" class="gomb ha-zarva">Kinyitás</label>
+          </div>
+          <div class="sorompo">
+            <input type="checkbox" id="sorompo2" class="kapcsolo" checked />
+            <div>
+              <h3>Kijárat B</h3>
+              <span class="cimke zold ha-nyitva">NYITVA</span>
+              <span class="cimke piros ha-zarva">ZÁRVA</span>
+            </div>
+            <label for="sorompo2" class="gomb sotet ha-nyitva">Bezárás</label>
+            <label for="sorompo2" class="gomb ha-zarva">Kinyitás</label>
+          </div>
+          <div class="sorompo">
+            <input type="checkbox" id="sorompo3" class="kapcsolo" />
+            <div>
+              <h3>Kijárat C</h3>
+              <span class="cimke zold ha-nyitva">NYITVA</span>
+              <span class="cimke piros ha-zarva">ZÁRVA</span>
+            </div>
+            <label for="sorompo3" class="gomb sotet ha-nyitva">Bezárás</label>
+            <label for="sorompo3" class="gomb ha-zarva">Kinyitás</label>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
