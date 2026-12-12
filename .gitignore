@@ -1,0 +1,8 @@
+# Frontend
+
+# Backend
+Backend/node_modules
+
+# Egyéb
+.env
+TODO.md
