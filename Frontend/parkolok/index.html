@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- Fejléc -->
     <header class="fejlec">
       <div class="fejlec-sor">
         <a class="logo" href="../fooldal/index.html">Parkolás</a>
@@ -16,17 +17,19 @@
         <label for="menu-kapcsolo" class="hamburger" aria-label="Menü">☰</label>
 
         <nav class="menu">
-          <a href="../parkolok/index.html">Parkolók</a>
+          <a href="../parkolok/index.html" aria-current="page">Parkolók</a>
           <a href="../berlet/index.html">Bérletvásárlás</a>
           <a href="../belepes/index.html">Belépés</a>
         </nav>
       </div>
     </header>
 
+    <!-- Tartalom -->
     <main class="oldal">
       <h1>Parkolókereső</h1>
       <p>Keress név, cím vagy szabad kapacitás alapján.</p>
 
+      <!-- Keresés -->
       <div class="kereso-sor">
         <input type="text" placeholder="Parkoló neve vagy címe" aria-label="Parkoló neve vagy címe" />
         <a class="gomb-vilagos"
@@ -47,6 +50,7 @@
       </div>
 
       <h2>Találatok</h2>
+      <!-- Találatok -->
       <div class="talalat-lista">
         <div class="talalat">
           <div>
@@ -78,6 +82,7 @@
       </div>
     </main>
 
+    <!-- Lábléc -->
     <footer class="lablec">
       <a class="link-gomb" href="../admin/index.html">Üzemeltetői felület</a>
     </footer>

@@ -1,33 +1,15 @@
-:root {
-  --lila: #6547e8;
-  --keret: #e4e0f7;
-  --zold: #0f7b5a;
-  --narancs: #c9841f;
-  --piros: #c0392b;
-}
-
+:root { --lila: #6547e8; --keret: #e4e0f7; --zold: #0f7b5a; --narancs: #c9841f; --piros: #c0392b; }
 * { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  font-family: system-ui, sans-serif;
-  line-height: 1.5;
-  color: #1d1a3a;
-  background: #f8f6ff;
-}
-
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.5; color: #1d1a3a; background: #f8f6ff; }
 h1, h2, h3, p { margin: 0.25rem 0; }
 h1 { font-size: 2rem; }
 h2 { font-size: 1.2rem; margin-top: 1.5rem; }
 h3 { font-size: 1rem; }
 a { color: inherit; text-decoration: none; }
-input { font: inherit; }
 .oldal { max-width: 960px; margin: 0 auto; padding: 1rem; }
-
 
 /* ===== Fejléc és menü ===== */
 .fejlec { background: white; border-bottom: 3px solid var(--lila); }
-
 .fejlec-sor {
   max-width: 960px;
   margin: 0 auto;
@@ -37,32 +19,23 @@ input { font: inherit; }
   justify-content: space-between;
   align-items: center;
 }
-
 .logo { font-size: 1.2rem; font-weight: bold; color: var(--lila); }
 .hamburger { font-size: 1.8rem; line-height: 1; cursor: pointer; }
 .menu { display: none; flex-direction: column; width: 100%; }
 .menu a { padding: 0.75rem 0; font-weight: bold; border-top: 1px solid var(--keret); }
 .menu a:hover { color: var(--lila); }
+.menu a[aria-current="page"] { color: var(--lila); text-decoration: underline 2px; text-underline-offset: 0.3rem; }
 .menu-kapcsolo:checked ~ .menu { display: flex; }
-
 @media (min-width: 600px) {
   .hamburger { display: none; }
   .menu { display: flex; flex-direction: row; width: auto; gap: 1.5rem; }
   .menu a { padding: 0.25rem 0; border: 0; }
 }
 
-
 /* ===== Fehér dobozok (kártya, űrlap, számláló...) ===== */
-.doboz, .sorompo {
-  background: white;
-  border: 1px solid var(--keret);
-  border-radius: 12px;
-  padding: 1rem;
-}
-
+.doboz, .sorompo { background: white; border: 1px solid var(--keret); border-radius: 12px; padding: 1rem; }
 .doboz { margin-top: 1rem; }
 .doboz h2 { margin-top: 0; }
-
 
 /* ===== Listák: a rács magától igazodik a képernyő szélességéhez ===== */
 .sorompo-lista {
@@ -72,18 +45,22 @@ input { font: inherit; }
   margin-top: 0.75rem;
 }
 
-
 /* ===== Admin ===== */
-.sor { display: flex; align-items: center; gap: 1rem; padding: 0.6rem 0; border-top: 1px solid var(--keret); font-size: 0.9rem; }
+.sor {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--keret);
+  font-size: 0.9rem;
+}
 .sor strong { min-width: 4.5rem; }
-.sorompo { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; }
-
+.sorompo { display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; }
 
 /* ===== Színek: a címke és a pont a szöveg színéből számolja a hátterét ===== */
 .zold { color: var(--zold); }
 .narancs { color: var(--narancs); }
 .piros { color: var(--piros); }
-
 .cimke {
   display: inline-block;
   padding: 0.1rem 0.6rem;
@@ -92,7 +69,6 @@ input { font: inherit; }
   font-weight: bold;
   background: color-mix(in srgb, currentColor 15%, white);
 }
-
 .pont-jel {
   display: inline-block;
   width: 8px;
@@ -102,8 +78,6 @@ input { font: inherit; }
   background: currentColor;
 }
 
-
-/* ===== Kapcsolók JavaScript nélkül =====
-   Rejtett jelölőnégyzet / rádiógomb + <label>. A :checked állapot cseréli a megjelenést. */
+/* ===== Kapcsolók JavaScript nélkül (rejtett jelölőnégyzet / rádiógomb + label, a :checked állapot váltja a megjelenést) ===== */
 .menu-kapcsolo { position: absolute; opacity: 0; pointer-events: none; }
 input:focus-visible ~ label { outline: 2px solid var(--lila); outline-offset: 2px; }

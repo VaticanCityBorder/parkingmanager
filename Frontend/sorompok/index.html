@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- Fejléc -->
     <header class="fejlec">
       <div class="fejlec-sor">
         <a class="logo" href="../admin/index.html">Üzemeltetői felület</a>
@@ -17,32 +18,35 @@
 
         <nav class="menu">
           <a href="../admin/index.html">Áttekintés</a>
-          <a href="../sorompok/index.html">Sorompók és napló</a>
+          <a href="../sorompok/index.html" aria-current="page">Sorompók és napló</a>
           <a href="../kijelzo/index.html">Kijelző</a>
           <a href="../fooldal/index.html">Weboldal</a>
         </nav>
       </div>
     </header>
 
+    <!-- Tartalom -->
     <main class="oldal">
       <h1>Sorompók és eseménynapló</h1>
       <p>A be- és kilépési pontok állapota, valamint a legutóbbi események.</p>
 
+      <!-- Sorompók állapota -->
       <div class="sorompo-lista">
-        <div class="sorompo allapot">
-          <h3>Bejárat A</h3>
+        <div class="sorompo">
+          <h3>Sorompó A</h3>
           <span class="cimke zold">NYITVA</span>
         </div>
-        <div class="sorompo allapot">
-          <h3>Kijárat B</h3>
+        <div class="sorompo">
+          <h3>Sorompó B</h3>
           <span class="cimke zold">NYITVA</span>
         </div>
-        <div class="sorompo allapot">
-          <h3>Kijárat C</h3>
+        <div class="sorompo">
+          <h3>Sorompó C</h3>
           <span class="cimke piros">ZÁRVA</span>
         </div>
       </div>
 
+      <!-- Eseménynapló -->
       <section class="doboz">
         <h2>Eseménynapló</h2>
         <div class="sor">

@@ -1,19 +1,6 @@
-:root {
-  --lila: #6547e8;
-  --keret: #e4e0f7;
-  --halk: #5b5878;
-}
-
+:root { --lila: #6547e8; --keret: #e4e0f7; --halk: #5b5878; }
 * { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  font-family: system-ui, sans-serif;
-  line-height: 1.5;
-  color: #1d1a3a;
-  background: #f8f6ff;
-}
-
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.5; color: #1d1a3a; background: #f8f6ff; }
 h1, h2, p { margin: 0.25rem 0; }
 h1 { font-size: 2rem; }
 h2 { font-size: 1.2rem; margin-top: 1.5rem; }
@@ -24,10 +11,8 @@ input { font: inherit; }
 .lablec { text-align: center; padding: 2rem 1rem; }
 .link-gomb { color: var(--lila); font-weight: bold; }
 
-
 /* ===== Fejléc és menü ===== */
 .fejlec { background: white; border-bottom: 3px solid var(--lila); }
-
 .fejlec-sor {
   max-width: 960px;
   margin: 0 auto;
@@ -37,20 +22,18 @@ input { font: inherit; }
   justify-content: space-between;
   align-items: center;
 }
-
 .logo { font-size: 1.2rem; font-weight: bold; color: var(--lila); }
 .hamburger { font-size: 1.8rem; line-height: 1; cursor: pointer; }
 .menu { display: none; flex-direction: column; width: 100%; }
 .menu a { padding: 0.75rem 0; font-weight: bold; border-top: 1px solid var(--keret); }
 .menu a:hover { color: var(--lila); }
+.menu a[aria-current="page"] { color: var(--lila); text-decoration: underline 2px; text-underline-offset: 0.3rem; }
 .menu-kapcsolo:checked ~ .menu { display: flex; }
-
 @media (min-width: 600px) {
   .hamburger { display: none; }
   .menu { display: flex; flex-direction: row; width: auto; gap: 1.5rem; }
   .menu a { padding: 0.25rem 0; border: 0; }
 }
-
 
 /* ===== Gombok ===== */
 .gomb {
@@ -62,12 +45,12 @@ input { font: inherit; }
   border-radius: 8px;
   font-weight: bold;
   cursor: pointer;
+  background: var(--lila);
+  border-color: var(--lila);
+  color: white;
 }
-
-.gomb { background: var(--lila); border-color: var(--lila); color: white; }
 .gomb:hover { opacity: 0.85; }
 .teljes { width: 100%; margin-top: 1rem; }
-
 
 /* ===== Fehér dobozok (kártya, űrlap, számláló...) ===== */
 .urlap {
@@ -75,11 +58,10 @@ input { font: inherit; }
   border: 1px solid var(--keret);
   border-radius: 12px;
   padding: 1rem;
+  margin-top: 1rem;
+  max-width: 600px;
 }
-
-.urlap { margin-top: 1rem; }
 .urlap h2 { margin-top: 0; }
-
 
 /* ===== Űrlapok ===== */
 input[type="text"], input[type="email"], input[type="password"] {
@@ -89,13 +71,9 @@ input[type="text"], input[type="email"], input[type="password"] {
   border-radius: 8px;
   background: white;
 }
-
-.urlap { max-width: 600px; }
 .urlap.kicsi { max-width: 420px; }
 .urlap > label { display: block; margin: 0.9rem 0 0.3rem; font-size: 0.85rem; font-weight: bold; }
 
-
-/* ===== Kapcsolók JavaScript nélkül =====
-   Rejtett jelölőnégyzet / rádiógomb + <label>. A :checked állapot cseréli a megjelenést. */
+/* ===== Kapcsolók JavaScript nélkül (rejtett jelölőnégyzet / rádiógomb + label, a :checked állapot váltja a megjelenést) ===== */
 .menu-kapcsolo { position: absolute; opacity: 0; pointer-events: none; }
 input:focus-visible ~ label { outline: 2px solid var(--lila); outline-offset: 2px; }

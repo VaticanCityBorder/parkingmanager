@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- Fejléc -->
     <header class="fejlec">
       <div class="fejlec-sor">
         <a class="logo" href="../admin/index.html">Üzemeltetői felület</a>
@@ -16,7 +17,7 @@
         <label for="menu-kapcsolo" class="hamburger" aria-label="Menü">☰</label>
 
         <nav class="menu">
-          <a href="../admin/index.html">Áttekintés</a>
+          <a href="../admin/index.html" aria-current="page">Áttekintés</a>
           <a href="../sorompok/index.html">Sorompók és napló</a>
           <a href="../kijelzo/index.html">Kijelző</a>
           <a href="../fooldal/index.html">Weboldal</a>
@@ -24,6 +25,7 @@
       </div>
     </header>
 
+    <!-- Tartalom -->
     <main class="oldal">
       <h1>Adminisztráció</h1>
       <p>A parkolóház teljes áttekintése egyetlen oldalon, a sorompók kezelésével együtt.</p>
@@ -80,6 +82,7 @@
         </div>
       </section>
 
+      <!-- Legutóbbi események -->
       <section class="doboz">
         <h2>Legutóbbi események</h2>
         <div class="sor">
@@ -107,37 +110,28 @@
       <section class="doboz">
         <h2>Sorompók kezelése</h2>
         <p class="kis-szoveg">Nyisd vagy zárd a be- és kijárati sorompókat.</p>
-        <!-- A gomb valójában egy jelölőnégyzethez tartozó címke: kattintásra a CSS (:checked) cseréli a feliratot és a címkét -->
+        <!-- A gombok egyelőre nem csinálnak semmit, a működést később JavaScript adja -->
         <div class="sorompo-lista">
           <div class="sorompo">
-            <input type="checkbox" id="sorompo1" class="kapcsolo" checked />
             <div>
-              <h3>Bejárat A</h3>
-              <span class="cimke zold ha-nyitva">NYITVA</span>
-              <span class="cimke piros ha-zarva">ZÁRVA</span>
+              <h3>Sorompó A</h3>
+              <span class="cimke piros">ZÁRVA</span>
             </div>
-            <label for="sorompo1" class="gomb sotet ha-nyitva">Bezárás</label>
-            <label for="sorompo1" class="gomb ha-zarva">Kinyitás</label>
+            <button type="button" class="gomb">Kinyitás</button>
           </div>
           <div class="sorompo">
-            <input type="checkbox" id="sorompo2" class="kapcsolo" checked />
             <div>
-              <h3>Kijárat B</h3>
-              <span class="cimke zold ha-nyitva">NYITVA</span>
-              <span class="cimke piros ha-zarva">ZÁRVA</span>
+              <h3>Sorompó B</h3>
+              <span class="cimke piros">ZÁRVA</span>
             </div>
-            <label for="sorompo2" class="gomb sotet ha-nyitva">Bezárás</label>
-            <label for="sorompo2" class="gomb ha-zarva">Kinyitás</label>
+            <button type="button" class="gomb">Kinyitás</button>
           </div>
           <div class="sorompo">
-            <input type="checkbox" id="sorompo3" class="kapcsolo" />
             <div>
-              <h3>Kijárat C</h3>
-              <span class="cimke zold ha-nyitva">NYITVA</span>
-              <span class="cimke piros ha-zarva">ZÁRVA</span>
+              <h3>Sorompó C</h3>
+              <span class="cimke zold">NYITVA</span>
             </div>
-            <label for="sorompo3" class="gomb sotet ha-nyitva">Bezárás</label>
-            <label for="sorompo3" class="gomb ha-zarva">Kinyitás</label>
+            <button type="button" class="gomb sotet">Bezárás</button>
           </div>
         </div>
       </section>
