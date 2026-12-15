@@ -26,9 +26,9 @@ CREATE TABLE `PARKOLO` (
 CREATE TABLE `ELLENORZOPONT` (
     `Ellenorzopont_ID` INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     `Parkolo_ID` INT UNSIGNED NOT NULL,
-    `Honnan_szint` INT NOT NULL,
-    `Hova_szint` INT NOT NULL,
-    `Sorompo_mod` VARCHAR(50) NOT NULL,
+    `Honnan_szint` INT NULL DEFAULT NULL,
+    `Hova_szint` INT NULL DEFAULT NULL,
+    `Sorompo_mod` ENUM('AUTO', 'NYITVA', 'ZARVA') NULL DEFAULT NULL,
     CONSTRAINT `fk_ellenorzopont_parkolo`
         FOREIGN KEY (`Parkolo_ID`)
         REFERENCES `PARKOLO` (`Parkolo_ID`)
@@ -52,9 +52,9 @@ CREATE TABLE `AUTO` (
     `Auto_ID` INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     `Rendszam` VARCHAR(20) NOT NULL,
     `Orszag` VARCHAR(100) NOT NULL,
-    `Marka` VARCHAR(100) NOT NULL,
-    `Tipus` VARCHAR(100) NOT NULL,
-    KEY `ix_auto_rendszam` (`Rendszam`)
+    `Marka` VARCHAR(100) NULL DEFAULT NULL,
+    `Tipus` VARCHAR(100) NULL DEFAULT NULL,
+    CONSTRAINT `uq_auto_rendszam_orszag` UNIQUE (`Rendszam`, `Orszag`)
 );
 
 CREATE TABLE `FELHASZNALO` (
@@ -84,8 +84,8 @@ CREATE TABLE `ADMIN` (
     `Admin_ID` INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     `Szervezet_ID` INT UNSIGNED NULL DEFAULT NULL,
     `Email` VARCHAR(254) NOT NULL,
-    `Nev` VARCHAR(150) NOT NULL,
-    `Jelszo_hash` VARCHAR(255) NOT NULL,
+    `Nev` VARCHAR(150) NULL DEFAULT NULL,
+    `Jelszo_hash` VARCHAR(255) NULL DEFAULT NULL,
     `Fo_admin` BOOLEAN NOT NULL DEFAULT FALSE,
     CONSTRAINT `uq_admin_email` UNIQUE (`Email`),
     CONSTRAINT `fk_admin_szervezet`
@@ -117,7 +117,7 @@ CREATE TABLE `PARKOLAS` (
     `Parkolo_ID` INT UNSIGNED NOT NULL,
     `Behajtas` DATETIME NOT NULL,
     `Kihajtas` DATETIME NULL DEFAULT NULL,
-    `Max_tavolsag` INT UNSIGNED NULL DEFAULT NULL,
+    `Max_tavolsag` INT UNSIGNED NOT NULL DEFAULT 0,
     `Dij` INT UNSIGNED NULL DEFAULT NULL,
     `Fizetve` BOOLEAN NOT NULL DEFAULT FALSE,
     CONSTRAINT `fk_parkolas_auto`
@@ -146,7 +146,7 @@ CREATE TABLE `BERLET` (
         FOREIGN KEY (`Felhasznalo_ID`)
         REFERENCES `FELHASZNALO` (`Felhasznalo_ID`)
         ON UPDATE CASCADE
-        ON DELETE RESTRICT,
+        ON DELETE CASCADE,
     CONSTRAINT `fk_berlet_auto`
         FOREIGN KEY (`Auto_ID`)
         REFERENCES `AUTO` (`Auto_ID`)
